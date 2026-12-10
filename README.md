@@ -26,41 +26,80 @@ Hello, I'm Imran, an aspiring Software Developer with a strong foundation in web
 
 ## 🛠️ Tech Stack
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<!-- Banner: nijer ager banner image-er link ekhane boshan (ager README theke src copy korun) -->
+<img src="https://github.com/nasif07/nasif07/assets/YOUR-BANNER-IMAGE-LINK" alt="Nasiful Islam Nasif - Web Developer" width="100%">
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+## About Me:
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=postman&logoColor=white)
+Hello, I'm Nasif, a dynamic and skilled web developer specializing in the MERN stack. Skilled in React.js, Next.js, Redux, Express.js, Node.js, and MongoDB. I've successfully crafted responsive and feature-rich websites that blend functionality with a seamless user experience.
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+## 📈 Current Stats
 
-### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=nasif07&theme=github-dark-blue&hide_border=true&border_radius=10)](https://git.io/streak-stats)
+
+</div>
+
+<div align="center">
+
+![Nasif's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nasif07&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nasif07&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+## 💻 Technologies that I know
+
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/html5.svg" alt="HTML5" title="HTML5" width="56" height="56" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/css3.svg" alt="CSS3" title="CSS3" width="56" height="56" /></a>
+  <a href="https://tailwindcss.com" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="56" height="56" /></a>
+  <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="56" height="56" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="56" height="56" /></a>
+  <a href="https://firebase.google.com" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/firebase.svg" alt="Firebase" title="Firebase" width="56" height="56" /></a>
+  <a href="https://react.dev" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/react.svg" alt="React" title="React" width="56" height="56" /></a>
+  <a href="https://nextjs.org" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/nextjs.svg" alt="Next.js" title="Next.js" width="56" height="56" /></a>
+  <a href="https://redux.js.org" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/redux.svg" alt="Redux" title="Redux" width="56" height="56" /></a>
+  <a href="https://www.typescriptlang.org" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="56" height="56" /></a>
+  <a href="https://vitejs.dev" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/vite.svg" alt="Vite" title="Vite" width="56" height="56" /></a>
+  <a href="https://www.mongodb.com" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="56" height="56" /></a>
+  <a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/nodejs.svg" alt="Node.js" title="Node.js" width="56" height="56" /></a>
+  <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/express.svg" alt="Express" title="Express" width="56" height="56" /></a>
+  <a href="https://git-scm.com" target="_blank"><img src="https://raw.githubusercontent.com/nasif07/nasif07/main/icons/git.svg" alt="Git" title="Git" width="56" height="56" /></a>
+</p>
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**FeedMe**](https://github.com/nasif07/feedme-client) | Food ordering web application with a clean, responsive UI | React, TypeScript, Node.js, MongoDB |
+| [**Stationary Shop**](https://github.com/nasif07/stationary-shop) | Full-stack e-commerce platform for stationery products | React, TypeScript, Express, MongoDB |
+| [**Paw Vista**](https://github.com/nasif07/paw-vista-pet-adoption-client) | Pet adoption platform to find and adopt pets | React, JavaScript, Firebase, Tailwind CSS |
+| [**East Delta University**](https://github.com/nasif07/east-delta-uni-client) | University website with a modern, responsive design | React, Tailwind CSS |
+| [**Trust Consultancy**](https://github.com/nasif07/trust-consultancy-client) | Corporate consultancy website | React, Tailwind CSS |
+
+## 🧠 What I Do
+
+- 🌐 Build responsive, user-friendly websites with the **MERN stack**
+- ⚡ Create fast frontend apps with **React, Next.js, and Vite**
+- 🔐 Develop secure REST APIs with **Node.js, Express, and MongoDB**
+- 🎨 Design clean UIs with **Tailwind CSS and Bootstrap**
+- 🔥 Integrate authentication and hosting with **Firebase**
+
+## 🤝 Let's Connect
+
+📧 **Email:** your.email@example.com
+💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+🌐 **Portfolio:** [your-portfolio.com](https://your-portfolio.com)
+📍 **Location:** Chattogram, Bangladesh
+
+---
+
+<div align="center">
+
+⭐ *If you like my work, consider giving a star to my repositories!* ⭐
+
+</div>
 
 ---
 
