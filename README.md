@@ -1,14 +1,17 @@
 <div align="center">
 
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Imran
 
-### Full-Stack Developer | Problem Solver | Open Source Enthusiast
+### Full-Stack Developer | Problem Solver 
 
 Building clean, scalable, and user-focused software.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=your-username&label=Profile%20Views&color=0e75b6&style=flat)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=vercel&logoColor=white)](https://your-portfolio.com)
 
 </div>
@@ -17,12 +20,7 @@ Building clean, scalable, and user-focused software.
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **scalable web applications and APIs**
-- 🌱 Currently learning **System Design, Cloud Architecture, and AI/ML integration**
-- 💡 Passionate about **clean code, performance, and developer experience**
-- 🤝 Open to **collaborations, freelance projects, and open-source contributions**
-- 📍 Based in **Chattogram, Bangladesh**
-- 💬 Ask me about **JavaScript, Python, React, Node.js, and databases**
+Hello, I'm Imran, an aspiring Software Developer with a strong foundation in web development. Skilled in React.js, Next.js, Redux, Express.js, Node.js, and MongoDB. I enjoy building responsive, user-friendly, and feature-rich web applications while continuously improving my programming and problem-solving skills.
 
 ---
 
